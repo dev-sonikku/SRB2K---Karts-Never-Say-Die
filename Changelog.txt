@@ -3,18 +3,22 @@
 - Saturn was updated to v10.1. Saturn Devs are cannibalizing Ring Racers' modern lua codes even more and I will continue to be here for it. Losts of changes and fixes from last time. Be sure to go digging in the options menus to discover the new stuff!
 Here's the link to their github changelog: https://github.com/Indev450/SRB2Kart-Saturn/releases
 
-- Like always, did a bit of modifying of Hellmaps and other stuff. We've got 600+ maps; some of them suck.
+- Like always, sent a few maps to Hell instead of normal rotation. We've got 600+ maps; the more we play the more of them we determine to be BANISHED. The map ranking addon helps with that too now.
+- Speaking of maps, updated a few packs and we have some new ones.
+
 
 - Replaced AiAi with Samba De Amigo (we trade one monkey for another).
-- Removed Neopolitan.
 - Removed Korone
+- Removed Morgana (Haru is the only P5 rep we need)
+- Removed Nostalgia Critic (HE WAS FUGLY)
 - Removed Low Tier God
-- Removed Jonesy
+- Removed Jonesy. He stands for too much evil now.
 - Removed Julia. RIP bozo.
-- Added FLOWERY
-- Added Caine
+- Added FLOWERY (Sorry to keep you waiting)
+- Added Caine 
 - Added Curly Brace (long time coming tbh)
 - Added Kenny McKormick
+- Added Vivian (TRANS RIGHTS)
 
 --- Changelog- Ver 2.7 ---
 

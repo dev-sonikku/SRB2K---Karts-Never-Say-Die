@@ -110,8 +110,9 @@ DE:     |SPNT |RACE | Lost City
 DF:     |     |RACE | Ancient Piston  
 DG:     |     |RACE | MKR DS Peach Gardens  
 DH:     |     |RACE | Sakura Raceway  
+DI:     |     |RACE | Mystic Ridge 
 DK:     |     |RACE | Chrome Gadget  
-DM:     |     |RACE | Aquatic Coast  
+DM:     |     |RACE | Coastal Temple  
 DN:     |     |RACE | Jelly Circuit 2  
 DP:     |     |RACE | Alpine Cake  
 DR:     |     |RACE | Sunset Beach  
@@ -270,7 +271,8 @@ LT:     |     |RACE | Iron Whale
 LU:     |     |RACE | Music Plant  
 LV:     |     |RACE | Sky Based  
 LX:     |     |RACE | Flying Machine  
-LY:     |     |RACE | Stranded Ship  
+LY:     |     |RACE | Stranded Ship
+LZ:     |     |RACE | Gumball Machine 
 M0:     |     |RACE | Desert Rift Neos 
 M1:     |     |RACE | Neon Sands  
 M3:     |     |RACE | Cascade Glade 

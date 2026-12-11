@@ -1,10 +1,9 @@
-                 _             __                      __                  ___ _        ____    ____  
-  /\ /\__ _ _ __| |_ ___    /\ \ \_____   _____ _ __  / _\ __ _ _   _     /   (_) ___  |___ \  | ___| 
- / //_/ _` | '__| __/ __|  /  \/ / _ \ \ / / _ \ '__| \ \ / _` | | | |   / /\ / |/ _ \   __) | |___ \ 
-/ __ \ (_| | |  | |_\__ \ / /\  /  __/\ V /  __/ |    _\ \ (_| | |_| |  / /_//| |  __/  / __/ _ ___) |
-\/  \/\__,_|_|   \__|___/ \_\ \/ \___| \_/ \___|_|    \__/\__,_|\__, | /___,' |_|\___| |_____(_)____/ 
-                                                                |___/                                 
-
+   __ __         __        _  __                   ____            ___  _       ___   ___ 
+  / //_/__ _____/ /____   / |/ /__ _  _____ ____  / __/__ ___ __  / _ \(_)__   |_  | ( _ )
+ / ,< / _ `/ __/ __(_-<  /    / -_) |/ / -_) __/ _\ \/ _ `/ // / / // / / -_) / __/_/ _  |
+/_/|_|\_,_/_/  \__/___/ /_/|_/\__/|___/\__/_/   /___/\_,_/\_, / /____/_/\__/ /____(_)___/ 
+                                                         /___/                            
+														 
 For the love of God, please read this whole thing. It answers so many questions you might have and I've tried to make it as clear and concise as possible.
 
 This update is still missing things, but if Kart Krew can put out a new version without proper playtesting, so can I.
@@ -64,12 +63,12 @@ Past that, god help you.
 
 --- KNOWN ISSUES/QUIRKS ---
 
-- Input lag is a thing, you're gonna have to get over it.
-- Reminder that you only need to launch the "first time setup" .bat once if needed!
+- Input lag is a thing, you're gonna have to get over it. (We also have a "Gentleman's Ping" enabled, so you will always be at minimum 4 frames of delay)
+- Reminder that you only need to launch the "first time setup" .bat ONCE if needed!
 - The game can and will crash at random with segment violations and stuff. That's normal, just restart.
 - If you boot the server with the .bat file with the intent to host, make sure not to let the demo play after the title screen. This will disable all of the server configurations and you will have to restart.
 - Remember, in order to join a server, launch the game raw from the exe. Don't use any of the .bat files. If you get disconnected from the server, you have to restart the client before joining again.
-- i've gay
+- i've gay 2
 - Sometimes you just die. Maps are made by random people who may or may not be pros at design. You gotta get over that, too.
 
 

@@ -11,7 +11,7 @@ Internal Name   	|  Display Name
 [adeleine       	] Adeleine
 [aerith         	] Aerith
 [agent3				] Agent 3
-[aiai    			] AiAi
+[amigo    			] Amigo
 [aigis  			] Aigis
 [amogus         	] Crewmate
 [amy            	] Amy
@@ -108,7 +108,6 @@ Internal Name   	|  Display Name
 [johnnybravo 		] Johnny Bravo
 [johnward       	] John Ward
 [jon_arbuckle		] Jon
-[jonesy     		] Jonesy Fortnite
 [jotaro   			] Jotaro
 [kaneda    			] Shotaro Kaneda
 [kat            	] Kat
@@ -119,7 +118,6 @@ Internal Name   	|  Display Name
 [kirby          	] Kirby
 [kiryu   			] Kiryu Kazuma
 [knuckles       	] Knuckles
-[korone    			] Korone Inugami
 [krabs       		] Mr. Krabs
 [kumatora   		] Kumatora
 [l4dfrancis     	] Francis
@@ -128,7 +126,6 @@ Internal Name   	|  Display Name
 [lilac      		] Sash Lilac
 [linkandepona		] Link & Epona
 [linkgb      		] Link
-[lowtiergod			] LowTierGod
 [lucas          	] Lucas
 [lucoa    			] Lucoa
 [luffy   			] Luffy
@@ -156,7 +153,6 @@ Internal Name   	|  Display Name
 [mkdsrob			] R. O. B.
 [mmmrat    			] Movie Maker Rat
 [monokuma       	] Monokuma
-[morgana    		] Morgana
 [morshu     		] Morshu
 [mothman   			] Mothman
 [mythra 			] Mythra
@@ -248,6 +244,7 @@ Internal Name   	|  Display Name
 [vegeta         	] Vegeta
 [vigilante      	] The Vigilante
 [vinny     			] Vinny Vinesauce
+[vivianttyd 		] Vivian
 [vyse    			] Vyse
 [wallacewng   		] Wallace
 [waluigibike		] Waluigi
@@ -299,6 +296,7 @@ Internal Name		| Appear Name
 [miku				] "BetaMiku", "Teto"
 [puttputt			] "Lightning"
 [pyra				] "Bike"
+[rainbowdash		] "Sunset"
 [robit				] "Scoria"
 [rouge				] "AgentRouge"
 [sally				] "SatAM"
@@ -341,6 +339,7 @@ Internal Name		| Dub Name(s)
 [metalsonic		 	] "metalknux"
 [miku		 		] "teto"
 [puttputt			] "Lightning"
+[rainbowdash		] "Sunset"
 [robit				] "Aero", "Scoria"
 [rouge				] "heroes", "racing"
 [sans				] "Papyrus"
