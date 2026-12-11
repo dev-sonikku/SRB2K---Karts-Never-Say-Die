@@ -110,7 +110,6 @@ Internal Name   	|  Display Name
 [jon_arbuckle		] Jon
 [jonesy     		] Jonesy Fortnite
 [jotaro   			] Jotaro
-[juliakart      	] Julia
 [kaneda    			] Shotaro Kaneda
 [kat            	] Kat
 [kelsora   			] Sora
@@ -162,7 +161,6 @@ Internal Name   	|  Display Name
 [mothman   			] Mothman
 [mythra 			] Mythra
 [necoarc     		] Neco Arc
-[neo       			] Neopolitan
 [nia    			] Nia
 [nights				] NiGHTS
 [noid    	    	] Noid
@@ -299,8 +297,6 @@ Internal Name		| Appear Name
 [metaknight			] "Dark", "Galacta"
 [metalsonic			] "FormulaMetal", "Metalknux"
 [miku				] "BetaMiku", "Teto"
-[neo				] "Chell", "Echo"
-[pim&charlie		] "Gwimbly"
 [puttputt			] "Lightning"
 [pyra				] "Bike"
 [robit				] "Scoria"
@@ -344,8 +340,6 @@ Internal Name		| Dub Name(s)
 [meggman			] "adventure"
 [metalsonic		 	] "metalknux"
 [miku		 		] "teto"
-[neo				] "Echo"
-[pim&charlie		] "Gwimbly"
 [puttputt			] "Lightning"
 [robit				] "Aero", "Scoria"
 [rouge				] "heroes", "racing"

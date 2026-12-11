@@ -1,6 +1,24 @@
+--- Changelog- Ver 2.8 ---
+
+- Saturn was updated to v10.1. Saturn Devs are cannibalizing Ring Racers' modern lua codes even more and I will continue to be here for it. Losts of changes and fixes from last time. Be sure to go digging in the options menus to discover the new stuff!
+Here's the link to their github changelog: https://github.com/Indev450/SRB2Kart-Saturn/releases
+
+- Like always, did a bit of modifying of Hellmaps and other stuff. We've got 600+ maps; some of them suck.
+
+- Replaced AiAi with Samba De Amigo (we trade one monkey for another).
+- Removed Neopolitan.
+- Removed Korone
+- Removed Low Tier God
+- Removed Jonesy
+- Removed Julia. RIP bozo.
+- Added FLOWERY
+- Added Caine
+- Added Curly Brace (long time coming tbh)
+- Added Kenny McKormick
+
 --- Changelog- Ver 2.7 ---
 
-- Saturn was updated to v9.2. Saturn Devs are cannibalizing Ring Racers' modern lua codes and I am here for it. Here's the link to the changelog: https://github.com/Indev450/SRB2Kart-Saturn/releases
+- Saturn was updated to v9.2.
 
 - Notably the "offline" / "local" ping delay system from Ring Racers is here. This will let me force a GLOBAL frame delay, essentially nerfing "host advantage". The default delay will be 4. Pray I do not alter it further.
 
