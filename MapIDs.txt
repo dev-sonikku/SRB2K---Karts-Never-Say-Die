@@ -483,6 +483,7 @@ WX:     |     |RACE | Cookie Country Classic
 WY:     |     |RACE | Cookie Country  
 X0:     |     |RACE | Angel Arrow  
 X1:     |     |RACE | Resort Island  
+X4:     |     |RACE | Delfino Island
 X7:     |     |RACE | Lovely Lab  
 X8:     |     |RACE | Hero Race  
 X9:     |     |RACE | Grub Pit  
