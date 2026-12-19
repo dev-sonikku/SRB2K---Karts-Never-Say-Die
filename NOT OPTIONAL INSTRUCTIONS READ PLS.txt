@@ -71,6 +71,35 @@ Past that, god help you.
 - i've gay 2
 - Sometimes you just die. Maps are made by random people who may or may not be pros at design. You gotta get over that, too.
 
+--- Items and General Gameplay Elements ---
+
+Kart is very much like Mario Kart and Crash Team Racing; IE, you get drive around a little map and get items and throw them at your opponents. A lot of SRB2K's gameplay loop relies on the drift mechanic, so don't be afraid to use it for corners and heavy turns!
+
+	Racer STATS - Every character has a SPEED and WEIGHT. These effect how fast you accelerate, your top speed, how tight you turn, and how much you can resist getting absolutely obliterated when someone/thing hits you. You can see them on the left of the character select screen on a nifty little graph. Knowing which stat spread works best for you takes a bit of time and testing, so be patient.
+	
+	Tricks - When going off a ramp, tap the brake button to do a trick! Your character will spin and you'll get a small boost when you hit the ground!
+	
+	ITEMS - Kart shares a lot of item ideas from other games, so a lot of them are fairly straightforward in their use. A lot of the weapons can be fired backward or forward by pressing up or down on your control before hitting the item button:
+			
+			-Banana - It's a banana peel. Hit it and spin out. You can toss them in an arc forward or drop them behind you.
+			-Sneakers - Your basic boost. Lasts a couple seconds and gives you a big speed increase.
+			-Orbinaut (Spike Ball) - The basic projectile. It goes forward or backward at full speed in a straight line. It bounces off walls and will hit ANYONE it comes in contact with.
+			-JAWS (Shark Rocket) - HOMING PROJECTILES. You'll see a reticle over your target in front of you, and it'll make its best college try to follow them and hit them.
+			-Ballhog (Pig Bomb) - Fires a bunch of bouncing bombs that spread out as they travel. Dropping them behind you will make them travel slower.
+			-Rocket Sneakers - Multi-booster. Don't mash it! Boost, then boost again when each boost stops to get the most out of it.
+			-Eggman Bomb - Makes a fake item box with a distinct symbol in the middle. You can toss it forward or drop it behind you. If you pick it up you'll get a few seconds before you explode...during which time you can bump another player to hot-potato the bomb to them! You also get a small speed boost during the countdown so you can catch someone and hand the explosive off.
+			-Mine - Stationary road hazard. Explodes when you come close. Toss it out in front of you and wait for it to arm.
+			-Hyudoro (Ghost) - Steals another player's item and makes you invisible/untargetable for a few seconds.
+			-Growth! (Arrow) - Makes you huge!! You become immune to rough terrain/offroad. Running over other players will also squish them. You also get MASSIVE versions of the Orbinauts and Bananas, which break into smaller ones when they hit another player.
+			-Invincibility - Speaks for itself; you get a speed boost and are invincible. Crash through other players and hazards with reckless abandon.
+			-Electric Shield - You get an electic ball around your character that deflects ONE instance of damage and makes a huge shockwave around you. You can also activate it manually and blast anyone near you. This can also be used to destroy some projectiles, namely the-
+			-Self Probelled Bomb (SPB) (The angry ball) - Kart's Blue Shell, but instead of just blasting the person in 1st, it'll start chasing them! You can outrun it if you're being chased, but one wrong move and you'll be blown into the air for the LONGEST SPINOUT IN THE GAME. You can destroy the bomb with the Electic Shield when it's behind you.
+			-Blue Shell - Yes, from Mario Kart. Works exactly like it does there. If you're in 1st, DIE. You can destroy it with an electric shield and good timing (or a VERY well-timed sneaker boost).
+			
+	Grind Rails - Some maps have rails you can grind on, generally giving you a speed boost. Press the brake button to hop off the rail. You'll keep grinding if you land on another rail. Most of the time the rails lead to better paths/shortcuts, too.
+	
+	Grappling Hooks - Some maps have grappling points (a ring will be floating above your head at the start of the race). It'll move in the direction the grapple point is located and turn green when you can connect to it. When it's green, press the brake button to latch onto the grapple point, and swing yourself off it like Spider-Man.
+
 
 --- Command Line Stuff ---
 
